@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
@@ -34,9 +34,9 @@ const Navbar = () => {
       <div className="container mx-auto flex items-center justify-center gap-8">
         <div className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
-              href={link.href}
+              to={link.href}
               className={`text-sm transition-colors duration-300 relative group ${
                 isActive(link.href) ? "text-primary" : "text-muted-foreground hover:text-primary"
               }`}
@@ -45,7 +45,7 @@ const Navbar = () => {
               <span className={`absolute -bottom-1 left-0 h-0.5 bg-primary rounded-full transition-all duration-300 ${
                 isActive(link.href) ? "w-full" : "w-0 group-hover:w-full"
               }`} />
-            </a>
+            </Link>
           ))}
           <ThemeToggle />
         </div>
@@ -66,9 +66,9 @@ const Navbar = () => {
       {mobileOpen && (
         <div className="md:hidden glass mt-2 mx-4 rounded-xl p-3 shadow-lg" style={{ animation: "slide-up-fade 0.3s ease-out forwards" }}>
           {navLinks.map((link, i) => (
-            <a
+            <Link
               key={link.href}
-              href={link.href}
+              to={link.href}
               onClick={() => setMobileOpen(false)}
               className={`block py-2.5 px-3 text-sm rounded-lg transition-all duration-200 ${
                 isActive(link.href) ? "text-primary bg-primary/5" : "text-muted-foreground hover:text-primary hover:bg-primary/5"
@@ -76,7 +76,7 @@ const Navbar = () => {
               style={{ animation: `stagger-in 0.3s ease-out ${i * 0.05}s forwards`, opacity: 0 }}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
       )}
