@@ -93,8 +93,8 @@ const HeroSection = () => {
 
           <div className="flex items-center gap-5 opacity-0 animate-fade-up" style={{ animationDelay: "0.6s" }}>
             {[
-              { icon: Github, href: "https://github.com", label: "GitHub" },
-              { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
+              { icon: Github, href: "https://github.com/AmitKumar388", label: "GitHub" },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/amitkumar-developer/", label: "LinkedIn" },
               { icon: Mail, href: "mailto:amitkumarhzb75@gmail.com", label: "Email" },
             ].map(({ icon: Icon, href, label }) => (
               <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer"

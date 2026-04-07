@@ -81,7 +81,7 @@ export const services: ServiceDetail[] = [
     ],
     addOns: [
       { label: "CI/CD pipeline setup", price: "+₹3,000" },
-      { label: "Kubernetes deployment", price: "+₹8,000" },
+      { label: "Docker deployment", price: "+₹8,000" },
     ],
   },
   {
@@ -105,7 +105,7 @@ export const services: ServiceDetail[] = [
     ],
     addOns: [
       { label: "Payment integration (Stripe)", price: "+₹5,000" },
-      { label: "Admin dashboard", price: "+₹7,000" },
+      { label: "AI Integration", price: "+₹10,000" },
     ],
   },
 ];

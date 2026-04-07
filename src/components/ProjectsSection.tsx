@@ -22,7 +22,8 @@ const projects: Project[] = [
       "Crafted responsive, accessible UI with React.js and Tailwind CSS",
     ],
     tech: ["React.js", "TypeScript", "Gemini", "Node.js", "Tailwind CSS"],
-    live: "#",
+    live: "https://smart-apply-ai-ten.vercel.app/",
+    repo: "https://github.com/AmitKumar388/SmartApply.ai.git",
   },
   {
     title: "Education Hub",
@@ -34,8 +35,8 @@ const projects: Project[] = [
       "Built REST APIs with Express.js connected to MongoDB",
     ],
     tech: ["TypeScript", "React.js", "MongoDB", "Express.js"],
-    live: "#",
-    repo: "#",
+    live: "https://learnscape-vault.vercel.app/",
+    repo: "https://github.com/AmitKumar388/learnscape-vault.git",
   },
   {
     title: "MoodRx",
@@ -47,7 +48,8 @@ const projects: Project[] = [
       "Collaborated in a 4-member team following Agile methodology",
     ],
     tech: ["React.js", "Node.js", "MongoDB", "JWT"],
-    repo: "#",
+    live: "https://mood-rx-zij5.vercel.app/",
+    repo: "https://github.com/adi01dev/MoodRx.git",
   },
 ];
 
